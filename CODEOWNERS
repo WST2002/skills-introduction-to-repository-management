@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @WST2002
+/src/backend/database.py      @WST2002
+/src/backend/routers/auth.py  @WST2002
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @WST2002
